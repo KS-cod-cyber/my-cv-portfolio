@@ -1,7 +1,7 @@
 {
   "cvLanguage": "en",
   "meta": {
-    "pageTitle": "Lorem Musterfrau — CV"
+    "pageTitle": "Kris S — CV"
   },
   "ariaNavbarLabel": "Main",
   "sectionTitles": {
@@ -14,18 +14,17 @@
     "generalInformation": "General Information"
   },
   "person": {
-    "firstName": "Lorem",
-    "lastName": "Musterfrau",
-    "jobTitle": "Junior Web Developer",
+    "firstName": "Kris",
+    "lastName": "S",
+    "jobTitle": "",
     "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
     "email": "lorem.musterfrau@email.com",
-    "phone": "+43 664 1234567",
-    "address": "Lorem ipsum 12, 8010 Graz"
+    "phone": "+43 664 000000",
+    "address": "Graz, 8010 Graz"
   },
   "photo": {
     "src": "/images/me.png",
-    "alt": "Stylized avatar of Lorem Musterfrau, a woman with curly brown hair and round black glasses"
-  },
+    "alt": "Stylized avatar of Lorem Musterfrau, a woman with darker brown strait hair " },
   "navigationElement": [
     {
       "label": "About",
@@ -45,9 +44,8 @@
       "label": "Education",
       "href": "#education",
       "confetti": { "emojis": ["📚", "🎓"], "emojiSize": 40, "confettiNumber": 40 }
-    },
-    {
-      "label": "Key facts",
+    },{
+      "label" : "Key facts",
       "href": "#key-facts",
       "confetti": { "emojis": ["💡", "⚡️", "🗝️"], "confettiNumber": 60 }
     }
@@ -80,8 +78,8 @@
   "skills": ["HTML", "CSS", "JavaScript", "Lorem ipsum"],
   "softSkills": ["Teamwork", "Communication", "Problem solving", "Lorem ipsum"],
   "languages": [
-    { "name": "German", "level": "Native" },
-    { "name": "English", "level": "B2" }
+    { "name": "German", "level": "B1-B2" },
+    { "name": "English", "level": "C1" }
   ],
   "generalInformation": [
     { "label": "Nationality", "value": "Lorem ipsum" },
