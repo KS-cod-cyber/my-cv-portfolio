@@ -19,20 +19,28 @@ const style = borderColor ? `--card-border: ${borderColor};` : undefined;
 </div>
 
 <style>
-	.card {
-		/* Defaults for this component only (override with borderColor prop). */
-		--card-border: var(--purple);
-		--card-bg: #ffffff;
-
-		display: flex;
-		justify-content: center;
-		background: var(--card-bg);
-		border: 2px solid var(--card-border);
-		border-radius: 0.75rem;
-		padding: 0.85rem 1rem;
-	}
-
-	.card--full {
-		width: 100%;
-	}
+/* US 5: soft 3D = bottom edge + shadow; lifts a little on hover. */
+.card {
+	--card-border: var(--purple-text);
+	--card-bg: #ffffff;
+	display: flex;
+	justify-content: center;
+	background: var(--card-bg);
+	border: 2px solid var(--card-border);
+	border-radius: 0.75rem;
+	padding: 0.85rem 1rem;
+	box-shadow:
+		0 2px 0 var(--card-border),
+		0 8px 16px color-mix(in srgb, var(--purple-text) 28%, transparent);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+	transform: translateY(-3px);
+	box-shadow:
+		0 3px 0 var(--card-border),
+		0 14px 24px color-mix(in srgb, var(--purple-text) 36%, transparent);
+}
+.card--full {
+	width: 100%;
+}
 </style>

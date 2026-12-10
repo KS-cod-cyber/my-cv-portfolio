@@ -17,14 +17,14 @@
     "firstName": "Kris",
     "lastName": "S",
     "jobTitle": "",
-    "quote": "Lorem ipsum dolor sit amet, consectetur adipiscing elit — I build simple, clear websites.",
-    "email": "lorem.musterfrau@email.com",
+    "quote": "— I build simple, clear websites.",
+    "email": "KrisS@email.com",
     "phone": "+43 664 000000",
     "address": "Graz, 8010 Graz"
   },
   "photo": {
     "src": "/images/me.png",
-    "alt": "Stylized avatar of Lorem Musterfrau, a woman with darker brown strait hair " },
+    "alt": "Stylized avatar of Kris S, a woman with darker brown strait hair " },
   "navigationElement": [
     {
       "label": "About",
@@ -79,7 +79,8 @@
   "softSkills": ["Teamwork", "Communication", "Problem solving", "Lorem ipsum"],
   "languages": [
     { "name": "German", "level": "B1-B2" },
-    { "name": "English", "level": "C1" }
+    { "name": "English", "level": "C1" },
+    { "name": "Croatian", "level": "C2" }
   ],
   "generalInformation": [
     { "label": "Nationality", "value": "Lorem ipsum" },
