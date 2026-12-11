@@ -17,11 +17,11 @@
 
 	/* Theme palette — names are easy to read.
 	   --purple = light decorative; --*-text / darker accents = WCAG AAA (≥7:1). */
-	--paper: #dfddeb; /* sheet background */
+	--paper: #d7d5e7; /* sheet background */
 	--grid: #c184e7; /* notebook lines */
-	--page: #e6a9da; /* page surround */
-	--ink: #3737c7; /* body text */
-	--link: #0b9167; /* links (AAA) */
+	--page: #c971b6; /* page surround */
+	--ink: #750484; /* body text */
+	--link: #06944a; /* links (AAA) */
 
 	--purple: #9b6fd0; /* light accent — borders, rings, decoration */
 	--purple-text: #5a4079; /* text / badges on soft — AAA */
@@ -29,9 +29,9 @@
 	--purple-focus: #3d2b54; /* darker focus ring */
 	--pink: #9c3a58; /* pink accent (AAA) */
 	--green: #20a126; /* AAA on soft green + white badges */
-	--blue: #305173; /* AAA on soft blue + white badges */
+	--blue: #7a2b64; /* AAA on soft blue + white badges */
 	--orange: #6a451d; /* AAA on soft orange + white badges */
-	--teal: #188b80; /* AAA */
+	--teal: #b70b7d; /* AAA */
 	--yellow: #baa124; /* highlighter (use with --ink) */
 
 	/* Layout helpers */

@@ -1,0 +1,35 @@
+# Query: navigation
+# ContextLines: 1
+
+6 results - 4 files
+
+src\components\shared\Navbar.astro:
+   5   * A prop is data passed into a component, like an argument passed to a function.
+   6:  * index.astro writes <Navbar links={cv.navigationElement} />.
+   7:  * `links` is the prop name. Its value is the `navigationElement` array from cv-raw-data.json.
+   8   * Each object has a label (the visible text) and an href (the address).
+
+   
+
+  24 
+  25: {/* <nav>: navigation landmark. ariaNavbarLabel (from JSON) names it for screen readers. */}
+  26  <nav class="site-navbar" aria-label={ariaNavbarLabel}>
+
+
+
+src\components\shared\Pill.astro:
+  11   * Bonus — add confetti on a link in src/data/cv-raw-data.json (JSON has no comments,
+  12:  * so the example lives here). Copy into a navigationElement entry:
+  13   *
+}
+
+
+src\data\cv-raw-data.json:
+  27      "alt": "Stylized avatar of Kris S, a woman with darker brown strait hair " },
+  28:   "navigationElement": [
+  29      {
+
+src\pages\index.astro:
+  17  <Layout title={cv.meta.pageTitle} lang={cv.cvLanguage}>
+  18: 	<Navbar links={cv.navigationElement} ariaNavbarLabel={cv.ariaNavbarLabel} />
+  19  	<main class="cv-sheet">
