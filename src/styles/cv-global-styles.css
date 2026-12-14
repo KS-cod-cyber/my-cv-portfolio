@@ -18,7 +18,7 @@
 	/* Theme palette — names are easy to read.
 	   --purple = light decorative; --*-text / darker accents = WCAG AAA (≥7:1). */
 	--paper: #d7d5e7; /* sheet background */
-	--grid: #c184e7; /* notebook lines */
+	--grid: #c184e7; /* no lines */
 	--page: #c971b6; /* page surround */
 	--ink: #750484; /* body text */
 	--link: #06944a; /* links (AAA) */
@@ -102,14 +102,16 @@ a:hover {
 	margin: var(--space) auto;
 	padding: calc(var(--space) * 1.5);
 	/* Notebook paper look */
-	background-color: var(--paper); /* #fffdfa — cream sheet */
-	background-image:
-		linear-gradient(var(--grid) 1px, transparent 1px),
-		/* horizontal lines */
-		linear-gradient(90deg, var(--grid) 1px, transparent 1px); /* vertical lines */
-	background-size: 24px 24px;
-	border: 0.5px solid var(--grid);
-}
+	background-color: var(--paper, #d7d5e7); 
+ 	background-image: radial-gradient(
+    circle, 
+	rgba(192,132,252,0.55) 1.5px,
+	transparent 1.5px
+	);
+    background-size: 24px 24px;
+   background-repeat: repeat;
+ }
+
 
 /* Notebook rings — decorative only (::before, not in the accessibility tree).
    Four binder rings (nearly closed horseshoe, no spine); hidden on mobile. */
